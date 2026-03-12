@@ -1,0 +1,131 @@
+/* styling with id */
+#para1{
+color: brown;
+background-color: aqua;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: 40px;
+
+
+}
+
+/*styling with class starts with a dot */
+
+.paraClass{
+background-color: aqua;
+font-style: italic;
+color: brown;
+font-weight: bold;
+
+}
+
+p{
+text-decoration: underline;
+
+}
+
+/*CSS GRID**/
+/*on each row indicate the grud area to appear as per number of partitions in the grid: eg 10 spannables to work*/
+
+#container{
+display: grid;
+grid-template-areas: 
+
+'a a a a a a a a a a '
+
+'b b c c c c c c d d'
+
+'e e e e e e e e e e '
+
+'f f g g g h h h i i '
+
+'j j j j j j j j j j '
+
+
+
+;
+}
+
+#divNav{
+
+grid-area: a;
+padding: 2px;
+margin: 4px;
+
+}
+
+#divA{
+
+grid-area: b;
+padding: 2px;
+margin: 4px;
+
+}
+
+#divHero{
+
+grid-area: c;
+padding: 2px;
+margin: 4px;
+
+}
+
+#divB{
+
+grid-area: d;
+padding: 2px;
+margin: 4px;
+
+}
+#divForm{
+
+grid-area: e;
+padding: 2px;
+margin: 4px;
+
+}
+
+#divCard1{
+
+grid-area: f;
+padding: 2px;
+margin: 4px;
+
+}
+
+#divCard2{
+
+grid-area: g;
+padding: 2px;
+margin: 4px;
+
+}
+
+
+
+#divCard3{
+
+grid-area: i;
+padding: 2px;
+margin: 4px;
+
+}
+
+#divCard4{
+
+grid-area: j;
+padding: 2px;
+margin: 4px;
+
+}
+
+#divFooter{
+
+grid-area: k;
+padding: 2px;
+margin: 4px;
+
+}
+
+
+
+
